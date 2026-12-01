@@ -813,3 +813,13 @@ superstore%>%ggplot(aes(x = Sales, y = Profit, color = cluster))+
         plot.title = element_text(family = "serif",face = "bold", color = "gray25"))
 
 ```
+
+### Quadrant Chart
+
+```{r}
+#| warning: false
+#| message: false
+
+
+
+```
