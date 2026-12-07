@@ -820,6 +820,8 @@ superstore%>%ggplot(aes(x = Sales, y = Profit, color = cluster))+
 #| warning: false
 #| message: false
 
-
+#quadrant boundaries
+discount_mid <- mean(superstore$Discount)
+quantity_mid <- mean(superstore$Quantity)
 
 ```
