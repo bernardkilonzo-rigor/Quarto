@@ -824,4 +824,10 @@ superstore%>%ggplot(aes(x = Sales, y = Profit, color = cluster))+
 discount_mid <- mean(superstore$Discount)
 quantity_mid <- mean(superstore$Quantity)
 
+#creating the quadrants for coloring
+superstore$quadrant<- with(superstore, ifelse(
+  superstore$Discount<discount_mid & superstore$Quantity<quantity_mid, "Q1",
+  ifelse(superstore$Discount<discount_mid & superstore$Quantity>quantity_mid, "Q2",
+         ifelse(superstore$Discount>discount_mid & superstore$Quantity<quantity_mid,"Q3","Q4")
+)))
 ```
