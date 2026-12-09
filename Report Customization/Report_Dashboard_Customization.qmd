@@ -37,6 +37,7 @@ library(paletteer)
 library(scales)
 library(treemapify)
 library(ggcorrplot)
+library(ggridges)
 ```
 
 ## The Data
@@ -51,6 +52,7 @@ superstore<-read.csv("https://raw.githubusercontent.com/bernardkilonzo-rigor/dat
 
 corr_data<-read.csv("https://raw.githubusercontent.com/bernardkilonzo-rigor/dataviz/refs/heads/main/data/Correlation%20matrix.csv")
 
+surface_temperature<-read_csv("https://raw.githubusercontent.com/bernardkilonzo-rigor/dataviz/main/data/global%20surface%20temperature.csv")
 ```
 
 ## The Analysis
