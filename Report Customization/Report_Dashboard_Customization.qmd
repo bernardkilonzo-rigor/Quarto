@@ -850,3 +850,17 @@ superstore%>%ggplot(aes(x = Discount, y = Quantity, color = quadrant)) +
         plot.title = element_text(family = "serif", face = "bold", size = 12, color = "gray25"),
         plot.caption = element_text(family = "serif", face = "italic", size = 10, color = "gray45"))
 ```
+
+### Ridgeline Plot
+
+```{r}
+#| warning: false
+#| message: false
+
+#pivoting dataset
+surface_temperature<-surface_temperature%>%
+  pivot_longer(cols = -c(Entity,Code, Month),
+               names_to = "Year",
+               values_to = "Temp")
+
+```
