@@ -863,4 +863,9 @@ surface_temperature<-surface_temperature%>%
                names_to = "Year",
                values_to = "Temp")
 
+#rounding-off values & computing month names
+surface_temperature<-surface_temperature%>%
+  mutate(tempr = round(Temp,3))%>%
+  mutate(mon = month.name[Month])
+
 ```
